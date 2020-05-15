@@ -1,6 +1,6 @@
 # CPU0 - APCPU 32
 
-[TOC]
+[[TOC]]
 
 The Cpu itself is considered an hardware device attached to the computer, and all the Cpu interrupts such as Abort, DivideByZero, etc, use the same interrupt handler, with the exception that Cpu interrupts cannot be disabled and are not queued. They are triggered immediately.
 
